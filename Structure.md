@@ -1,3 +1,4 @@
+```
 ## studios
 id: varchar(36)
 name: varchar(100)
@@ -142,3 +143,4 @@ id: varchar(36)
 name: varchar(100)
 value: varchar(255)
 bank_details_id: varchar(36)
+```
